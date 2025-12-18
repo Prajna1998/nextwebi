@@ -1,0 +1,23 @@
+
+.icon-left-open:before { content: '\e800'; } /* '' */
+.icon-right-open:before { content: '\e801'; } /* '' */
+.icon-up-open:before { content: '\e802'; } /* '' */
+.icon-down-open:before { content: '\e803'; } /* '' */
+.icon-down-open-1:before { content: '\e804'; } /* '' */
+.icon-left-open-1:before { content: '\e805'; } /* '' */
+.icon-right-open-1:before { content: '\e806'; } /* '' */
+.icon-up-open-1:before { content: '\e807'; } /* '' */
+.icon-left-open-big:before { content: '\e808'; } /* '' */
+.icon-right-open-big:before { content: '\e809'; } /* '' */
+.icon-down-open-big:before { content: '\e80a'; } /* '' */
+.icon-ok:before { content: '\e80b'; } /* '' */
+.icon-check:before { content: '\e80c'; } /* '' */
+.icon-ok-1:before { content: '\e80d'; } /* '' */
+.icon-ok-2:before { content: '\e80e'; } /* '' */
+.icon-quote-left:before { content: '\e80f'; } /* '' */
+.icon-right:before { content: '\e810'; } /* '' */
+.icon-down:before { content: '\e811'; } /* '' */
+.icon-up:before { content: '\e812'; } /* '' */
+.icon-quote-left-1:before { content: '\f10d'; } /* '' */
+.icon-paper-plane:before { content: '\f1d8'; } /* '' */
+.icon-paper-plane-empty:before { content: '\f1d9'; } /* '' */
